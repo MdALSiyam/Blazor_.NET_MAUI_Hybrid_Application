@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Blazor\\VeyraMobile\\obj\\Debug\\net9.0-android\\scopedcss\\bundle\\VeyraMobile.styles.css",
+      "PackagePath": "staticwebassets\\VeyraMobile.styles.css"
+    },
+    {
+      "Id": "E:\\Blazor\\VeyraMobile\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "E:\\Blazor\\VeyraMobile\\wwwroot\\css\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\Blazor\\VeyraMobile\\wwwroot\\css\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\Blazor\\VeyraMobile\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "E:\\Blazor\\VeyraMobile\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.VeyraMobile.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.VeyraMobile.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.build.VeyraMobile.props",
+      "PackagePath": "build\\VeyraMobile.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildMultiTargeting.VeyraMobile.props",
+      "PackagePath": "buildMultiTargeting\\VeyraMobile.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0-android\\staticwebassets\\msbuild.buildTransitive.VeyraMobile.props",
+      "PackagePath": "buildTransitive\\VeyraMobile.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
